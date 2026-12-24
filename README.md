@@ -16,7 +16,15 @@ These are study exercises, not a single application. The original numbering is r
 | [06-bios-and-interrupts](examples/06-bios-and-interrupts) | BIOS services, keyboard scancodes, interrupt handling | 6 |
 | [07-assessment-practice](examples/07-assessment-practice) | Quiz, midterm and viva exercises | 4 |
 
-## Build
+## Local run setup
+
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/x86-Assembly-Practice-NASM.git
+cd x86-Assembly-Practice-NASM
+```
+
 
 Install [NASM](https://www.nasm.us/) and use a DOS-compatible emulator such as [DOSBox](https://www.dosbox.com/) for experimentation. The exercises use real-mode DOS `.COM` output, not modern native Windows executables.
 
