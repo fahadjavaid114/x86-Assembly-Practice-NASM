@@ -43,3 +43,15 @@ Run these exercises in an isolated DOS emulator, not on the host machine. In par
 Collected by Fahad Javaid during COAL practice. The collection includes classroom demonstrations and assessment practice alongside personal exercises; inclusion is not a claim that every classroom example is original. The original practice filenames are retained and the personal identifier in the viva example is replaced with a fictional placeholder.
 
 The Ping Pong project is maintained separately at [PingPong-x86-Assembly](https://github.com/fahadjavaid114/PingPong-x86-Assembly). Third-party project copies, an empty file, executables, and toolchain binaries are not part of this repository.
+
+## Coursework cross-reference
+
+The recovered COAL Lab 5, Lab 10 and Assignment 1 reports contain the same algorithms as the following existing programs. The report versions use occasional different test inputs or equivalent numeric literals; the repository retains the existing source version instead of duplicating exercises.
+
+| Coursework | Existing programs |
+| --- | --- |
+| Lab 5 | [Task 1](examples/02-arrays-and-bitwise/8.asm), [Task 2](examples/02-arrays-and-bitwise/10.asm) |
+| Lab 10 | [Task 1](examples/05-string-operations/30.asm), [Task 2](examples/05-string-operations/31.asm), [Task 3](examples/04-text-mode-graphics/32.asm) |
+| Assignment 1 | [Task 1](examples/02-arrays-and-bitwise/28A1.asm), [Task 2](examples/02-arrays-and-bitwise/28A2.asm), [Task 3](examples/02-arrays-and-bitwise/28A3.asm), [Task 4](examples/03-stack-and-subroutines/28A4.asm), [Task 5](examples/02-arrays-and-bitwise/28A5.asm), [Task 6](examples/03-stack-and-subroutines/28A6.asm) |
+
+The report inputs differ in Assignment 1 tasks 4 (input 2 instead of 6), 5 (eight elements instead of seven), and Lab 10 task 1 (strings `abc` and `bc` instead of `a` and `b`). No additional algorithms were found.
